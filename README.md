@@ -19,8 +19,7 @@ Here are some ideas to get you started:
 
 # UBERGOONZ
 
-### Engineering the Future of Software
-
+### [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Engineering+the+Future+of+Software)](https://git.io/typing-svg)
 **AI-Augmented Development | Platform Engineering | DevOps**
 
 Building intelligent engineering platforms,
