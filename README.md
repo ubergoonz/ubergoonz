@@ -14,3 +14,56 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<div align="center">
+
+# UBERGOONZ
+
+### Engineering the Future of Software
+
+**AI-Augmented Development | Platform Engineering | DevOps**
+
+Building intelligent engineering platforms,
+automation and next-generation developer experiences.
+
+</div>
+
+---
+
+## About
+
+Passionate about engineering excellence, developer
+productivity and transforming software engineering
+through automation and artificial intelligence.
+
+## Focus Areas
+
+- 🤖 AI-Augmented Software Development
+- 🧠 Generative AI & Agentic Engineering
+- ⚙️ Developer Productivity & Platform Engineering
+- 🚀 DevOps & CI/CD Automation
+- ☁️ Cloud Native Infrastructure
+
+## Technology
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?logo=gitlab&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
+
+## Current Explorations
+
+- AI agents for software engineering
+- Model Garden and LLM orchestration
+- AI-powered SDLC automation
+- Engineering effectiveness metrics
+
+---
+
+<div align="center">
+
+*Automate the routine. Augment the intelligence. Elevate engineering.*
+
+</div>
+
